@@ -1,0 +1,15 @@
+# Python-generated files
+
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+venv
+
+#  env variables
+.env
+Day1_Cloud_Intigration.docx
+README.md
